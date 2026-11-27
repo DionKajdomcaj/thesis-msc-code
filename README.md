@@ -34,7 +34,6 @@ MNIST and Fashion-MNIST are downloaded automatically into `data/` on first use.
 | `figures/` | figure scripts and generated figures |
 | `scripts/` | batch rerun script for the protocol-family-A arms |
 | `results_*/` | per-run accuracies, training histories (`all_results.json`) and analysis outputs |
-| `SET-MLP-Sparse-Python-Data-Structures/` | the original SET-MLP implementation by Mocanu et al., used as a reference |
 
 ## Running
 
@@ -95,5 +94,4 @@ https://doi.org/10.1038/s41467-018-04316-3
 
 ## License
 
-MIT, see `LICENSE`. This covers the thesis code; `SET-MLP-Sparse-Python-Data-Structures/`
-is the original work of Mocanu et al. and keeps its authors' terms.
+MIT, see `LICENSE`.

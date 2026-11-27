@@ -587,7 +587,7 @@ def main() -> None:
     )
     LOGGER.info(
         "Paper target: Fashion-MNIST SET-MLP with SReLU, dropout 0.3, ~500 epochs; "
-        "expect ~90%% (Fig. 6), not the ~82%% of experiments_legacy_sparse.py"
+        "expect ~90%% (Fig. 6)"
     )
 
 
