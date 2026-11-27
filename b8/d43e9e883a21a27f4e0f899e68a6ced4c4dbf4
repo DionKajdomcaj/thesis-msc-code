@@ -1,0 +1,21 @@
+LICENSE
+  s_18456f81575c27::t_50babf68615d85 1-21
+README.md
+  s_18456f81575c27::t_728a91b93b0d92 95-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "b8d43e9e883a21a27f4e0f899e68a6ced4c4dbf4",
+  "prompts": {},
+  "sessions": {
+    "s_18456f81575c27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "48adc8c6-4d75-4858-9a20-5996d4697bf1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "DionKajdomcaj <dion.kajdomcaj@outlook.com>"
+    }
+  }
+}
