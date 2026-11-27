@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+    <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+    <meta name="viewport" content="width=device-width">
+    <meta name="format-detection" content="telephone=no">
+    <style type="text/css" data-premailer="ignore">
+@media only screen and (max-width: 600px) {
+  body {
+    padding: 0 !important;
+  }
+  a {
+    max-width: 130px !important;
+  }
+  a.mobile {
+    padding: 0 !important;
+  }
+  table {
+    width: 100% !important;
+  }
+}
+@media only screen and (max-width: 420px){
+  a.button {
+    min-width: 150px !important;
+    padding: 15px 15px !important;
+    font-size: 16px !important;
+  }
+  p {
+    margin-bottom: 0 !important;
+    font-size: 16px !important;
+  }
+  img {
+    padding: 0px !important;
+    max-width: 350px !important;
+  }
+  img.logo {
+    max-width: 120px !important;
+    width: 100% !important;
+  }
+  td {
+    padding: 10px !important;
+  }
+  td.mobile {
+    padding: 0 0 10px 0 !important;
+  }
+  h1 {
+    margin-bottom: 0 !important;
+  }
+  h2 {
+    margin-top: 20px !important;
+    margin-bottom: 0 !important;
+  }
+  h3 {
+        margin-top: 10px !important;
+  }
+}
+@media only screen and (max-width: 350px){
+   img {
+    padding: 0px !important;
+    max-width: 310px !important;
+  }
+  img.logo {
+    max-width: 100px !important;
+    width: 100% !important;
+  }
+  td.mobile {
+    padding: 0 !important;
+  }
+}
+    </style>
+    <!-- Outlook fix -->
+    <!--[if gte mso 9]>
+    <style type="text/css">
+      table {
+        border-collapse: collapse !important;
+      }
+      td {
+        border-collapse: collapse !important;
+      }
+    </style>
+    <![endif]-->
+    <!--[if mso]>
+    <style type=”text/css”>
+.fallback-text {
+font-family: Arial, sans-serif;
+}
+    </style>
+    <![endif]-->
+</head>
+<body
+    style="-webkit-text-size-adjust: none; -ms-text-size-adjust: none; margin: 0; padding: 40px 0 0 0; background-color: #f7fbff;">
+<table cellspacing="0" border="0" cellpadding="0" align="center" bgcolor="#ffffff"
+       style=" max-width: 650px; border-spacing: 0; border-collapse: separate; table-layout: fixed; letter-spacing: 0; font-size: 18px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #161643; border: 1px solid #9696B970; border-radius: 10px;">
+    <tbody>
+    <tr>
+        <td style=" padding: 30px;">
+            <table width="100% !important"
+                   style="border-spacing: 0; border-collapse: separate; table-layout: fixed; font-size: 18px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #161643;">
+                <tbody>
+                <tr>
+                    <td align="center">
+                        <img class="logo"
+                             src={{logo}}
+                             alt="https://landing.chekin.com/hubfs/HTML%20email%20assets/Placeholder%20logo.png"
+                             nosend="1" align="center"
+                             style="max-height: 80px; max-width: 200px; height: auto !important; width: auto !important;">
+                        <h1 style="text-align: center; font-weight: bold; font-size: 24px; margin-top: 20px !important;">
+                            Payment Required for Deal
+                        </h1>
+                        <p style="margin-top: 0px !important;">Booking at <b>{{property_name}}</b></p>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding-top: 0px !important;">
+                        <table align="center" width="60%">
+                            <tbody>
+                            <tr>
+                                <td style="border-right: 0.5px solid #9696B940; text-align: center; padding: 0 0 10px 0 !important;">
+                                    <p style="margin-bottom: 5px; margin-top: 0px !important; color: #385CF8">
+                                        Check-in:</p>
+                                    <p style="margin-bottom: 5px; margin-top: 5px !important; font-size: 20px;">{{check_in_date}}</p>
+                                </td>
+                                <td style="text-align: center; margin-bottom: 0;  padding: 0 0 10px 0 !important;">
+                                    <p style="margin-bottom: 5px; margin-top: 0px !important; color: #385CF8">
+                                        Check-out:</p>
+                                    <p style="margin-bottom: 5px; margin-top: 5px !important; font-size: 20px;">{{check_out_date}}</p>
+                                </td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+            <table width="100%"
+                   style="border-spacing: 0; border-collapse: separate; table-layout: fixed; font-size: 16px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #161643;">
+                <tbody>
+                <tr>
+                    <td style="padding: 10px 0;">
+                        <p style="text-align: center; margin: 20px 0;">The host has approved the deal request <b>{{deal_name}}</b>,
+                            to finalize and make the deal effective you need to complete the payment. Click the button
+                            below to continue with the payment.
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="vertical-align: middle !important; text-align: center; padding: 0 0 10px 0;">
+                        <!--[if gte mso 9]>
+                        <v:roundrect xmlns_v="urn:schemas-microsoft-com:vml"
+                                     xmlns_w="urn:schemas-microsoft-com:office:word"
+                                     href="{{online_check_in_deal_payment_link}}"
+                                     style="height:48px;v-text-anchor:middle; min-width: 200px;" arcsize="5%"
+                                     strokecolor="#385CF8" fillcolor="#385CF8">
+                            <w:anchorlock/>
+                            <center style="color:#ffffff;font-family:Helvetica, Arial,sans-serif;font-size:18px;">Pay
+                                Now
+                            </center>
+                        </v:roundrect>
+                        <![endif]-->
+                        <a href="{{online_check_in_deal_payment_link}}"
+                           style="background-color: #385CF8; border:none; border-radius:6px; color:#ffffff; display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 18px; line-height: 50px; text-align: center; text-decoration:none; min-width: 180px; -webkit-text-size-adjust:none;mso-hide:all; ">Pay
+                            Now</a>
+                    </td>
+                </tr>
+                <tr style="padding-top: 10px;">
+                    <td style="vertical-align: middle !important; text-align: center; padding: 0 0 10px 0;   padding-top: 15px">
+                        <p>If you are unable to click the button above, copy and paste the following link on your
+                            internet browser:
+                        <p>{{online_check_in_deal_payment_link}}</a></p>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+    </tbody>
+</table>
+<table cellspacing="0" border="0" cellpadding="0" align="center"
+       style="max-width: 650px; padding: 60px 0;border-spacing: 0; border-collapse: separate; table-layout: fixed; letter-spacing: 0; font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #9696B9;">
+    <tbody>
+    <tr>
+        <td>
+            <div style=" text-decoration: none; font-size: 16px; text-align: center; ">Powered by <a
+                href="https://chekin.com/" style="border: none; outline: none;"><img
+                src="https://f.hubspotusercontent10.net/hubfs/8776616/Logos/logo-email-footer.png" valign="top"
+                width="60" nosend="1" style="border: 0; height: auto; outline: none; display: inline-block; "></a></div>
+        </td>
+    </tr>
+    <tr>
+        <td style="text-align: center;">
+            <p>You have received this email because the host of your upcoming reservation is using Chekin services. Your
+                email will not be saved or used for other purpose.</p>
+        </td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>

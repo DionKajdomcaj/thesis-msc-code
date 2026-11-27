@@ -1,0 +1,172 @@
+condition,family,run_id,layer,active
+fixed random eps20,B,0,hidden1,1000
+fixed random eps20,B,0,hidden2,1000
+fixed random eps20,B,0,hidden3,1000
+fixed random eps20,B,1,hidden1,1000
+fixed random eps20,B,1,hidden2,1000
+fixed random eps20,B,1,hidden3,1000
+fixed random eps20,B,2,hidden1,1000
+fixed random eps20,B,2,hidden2,1000
+fixed random eps20,B,2,hidden3,1000
+fixed random eps20,B,3,hidden1,1000
+fixed random eps20,B,3,hidden2,1000
+fixed random eps20,B,3,hidden3,1000
+fixed random eps20,B,4,hidden1,1000
+fixed random eps20,B,4,hidden2,1000
+fixed random eps20,B,4,hidden3,1000
+fixed random eps15,B,0,hidden1,1000
+fixed random eps15,B,0,hidden2,1000
+fixed random eps15,B,0,hidden3,1000
+fixed random eps15,B,1,hidden1,1000
+fixed random eps15,B,1,hidden2,1000
+fixed random eps15,B,1,hidden3,1000
+fixed random eps15,B,2,hidden1,1000
+fixed random eps15,B,2,hidden2,1000
+fixed random eps15,B,2,hidden3,1000
+fixed random eps15,B,3,hidden1,1000
+fixed random eps15,B,3,hidden2,1000
+fixed random eps15,B,3,hidden3,1000
+fixed random eps15,B,4,hidden1,1000
+fixed random eps15,B,4,hidden2,1000
+fixed random eps15,B,4,hidden3,1000
+SET,B,0,hidden1,1000
+SET,B,0,hidden2,1000
+SET,B,0,hidden3,1000
+SET,B,1,hidden1,1000
+SET,B,1,hidden2,1000
+SET,B,1,hidden3,1000
+SET,B,2,hidden1,1000
+SET,B,2,hidden2,1000
+SET,B,2,hidden3,1000
+SET,B,3,hidden1,1000
+SET,B,3,hidden2,1000
+SET,B,3,hidden3,1000
+SET,B,4,hidden1,1000
+SET,B,4,hidden2,1000
+SET,B,4,hidden3,1000
+SET post-prune,B,0,hidden1,624
+SET post-prune,B,0,hidden2,513
+SET post-prune,B,0,hidden3,938
+SET post-prune,B,1,hidden1,637
+SET post-prune,B,1,hidden2,521
+SET post-prune,B,1,hidden3,954
+SET post-prune,B,2,hidden1,650
+SET post-prune,B,2,hidden2,533
+SET post-prune,B,2,hidden3,948
+SET post-prune,B,3,hidden1,667
+SET post-prune,B,3,hidden2,505
+SET post-prune,B,3,hidden3,927
+SET post-prune,B,4,hidden1,625
+SET post-prune,B,4,hidden2,540
+SET post-prune,B,4,hidden3,937
+magnitude 125k,B,0,hidden1,988
+magnitude 125k,B,0,hidden2,527
+magnitude 125k,B,0,hidden3,325
+magnitude 125k,B,1,hidden1,973
+magnitude 125k,B,1,hidden2,487
+magnitude 125k,B,1,hidden3,284
+magnitude 125k,B,2,hidden1,974
+magnitude 125k,B,2,hidden2,496
+magnitude 125k,B,2,hidden3,343
+magnitude 125k,B,3,hidden1,975
+magnitude 125k,B,3,hidden2,509
+magnitude 125k,B,3,hidden3,345
+magnitude 125k,B,4,hidden1,981
+magnitude 125k,B,4,hidden2,493
+magnitude 125k,B,4,hidden3,334
+magnitude 91k,B,0,hidden1,963
+magnitude 91k,B,0,hidden2,369
+magnitude 91k,B,0,hidden3,209
+magnitude 91k,B,1,hidden1,938
+magnitude 91k,B,1,hidden2,312
+magnitude 91k,B,1,hidden3,194
+magnitude 91k,B,2,hidden1,956
+magnitude 91k,B,2,hidden2,332
+magnitude 91k,B,2,hidden3,236
+magnitude 91k,B,3,hidden1,959
+magnitude 91k,B,3,hidden2,349
+magnitude 91k,B,3,hidden3,236
+magnitude 91k,B,4,hidden1,951
+magnitude 91k,B,4,hidden2,337
+magnitude 91k,B,4,hidden3,223
+magnitude 125k per-layer,B,0,hidden1,943
+magnitude 125k per-layer,B,0,hidden2,913
+magnitude 125k per-layer,B,0,hidden3,948
+magnitude 125k per-layer,B,1,hidden1,915
+magnitude 125k per-layer,B,1,hidden2,929
+magnitude 125k per-layer,B,1,hidden3,970
+magnitude 125k per-layer,B,2,hidden1,924
+magnitude 125k per-layer,B,2,hidden2,925
+magnitude 125k per-layer,B,2,hidden3,964
+uniform eps1,A,0,hidden1,436
+uniform eps1,A,0,hidden2,339
+uniform eps1,A,0,hidden3,621
+uniform eps1,A,1,hidden1,450
+uniform eps1,A,1,hidden2,350
+uniform eps1,A,1,hidden3,621
+uniform eps1,A,2,hidden1,444
+uniform eps1,A,2,hidden2,351
+uniform eps1,A,2,hidden3,619
+uniform eps10,A,0,hidden1,998
+uniform eps10,A,0,hidden2,999
+uniform eps10,A,0,hidden3,999
+uniform eps10,A,1,hidden1,999
+uniform eps10,A,1,hidden2,998
+uniform eps10,A,1,hidden3,1000
+uniform eps10,A,2,hidden1,997
+uniform eps10,A,2,hidden2,1000
+uniform eps10,A,2,hidden3,1000
+uniform eps20,A,0,hidden1,1000
+uniform eps20,A,0,hidden2,1000
+uniform eps20,A,0,hidden3,1000
+uniform eps20,A,1,hidden1,1000
+uniform eps20,A,1,hidden2,1000
+uniform eps20,A,1,hidden3,1000
+uniform eps20,A,2,hidden1,1000
+uniform eps20,A,2,hidden2,1000
+uniform eps20,A,2,hidden3,1000
+uniform eps50,A,0,hidden1,1000
+uniform eps50,A,0,hidden2,1000
+uniform eps50,A,0,hidden3,1000
+uniform eps50,A,1,hidden1,1000
+uniform eps50,A,1,hidden2,1000
+uniform eps50,A,1,hidden3,1000
+uniform eps50,A,2,hidden1,1000
+uniform eps50,A,2,hidden2,1000
+uniform eps50,A,2,hidden3,1000
+preferential eps1,A,0,hidden1,185
+preferential eps1,A,0,hidden2,151
+preferential eps1,A,0,hidden3,435
+preferential eps1,A,1,hidden1,170
+preferential eps1,A,1,hidden2,148
+preferential eps1,A,1,hidden3,409
+preferential eps1,A,2,hidden1,181
+preferential eps1,A,2,hidden2,127
+preferential eps1,A,2,hidden3,392
+preferential eps20,A,0,hidden1,769
+preferential eps20,A,0,hidden2,706
+preferential eps20,A,0,hidden3,969
+preferential eps20,A,1,hidden1,767
+preferential eps20,A,1,hidden2,694
+preferential eps20,A,1,hidden3,971
+preferential eps20,A,2,hidden1,753
+preferential eps20,A,2,hidden2,695
+preferential eps20,A,2,hidden3,977
+inverse eps1,A,0,hidden1,499
+inverse eps1,A,0,hidden2,731
+inverse eps1,A,0,hidden3,904
+inverse eps1,A,1,hidden1,520
+inverse eps1,A,1,hidden2,744
+inverse eps1,A,1,hidden3,905
+inverse eps1,A,2,hidden1,509
+inverse eps1,A,2,hidden2,748
+inverse eps1,A,2,hidden3,922
+inverse eps20,A,0,hidden1,1000
+inverse eps20,A,0,hidden2,1000
+inverse eps20,A,0,hidden3,1000
+inverse eps20,A,1,hidden1,1000
+inverse eps20,A,1,hidden2,1000
+inverse eps20,A,1,hidden3,1000
+inverse eps20,A,2,hidden1,1000
+inverse eps20,A,2,hidden2,1000
+inverse eps20,A,2,hidden3,1000

@@ -1,0 +1,49 @@
+arm means (sd over seeds)
+  mnist_set                      n=3  final 98.57 +/- 0.09  best 98.78 +/- 0.01  last50 98.61 +/- 0.03
+  mnist_fixprob                  n=3  final 98.29 +/- 0.09  best 98.47 +/- 0.05  last50 98.29 +/- 0.06
+  fashion_set_fresh              n=5  final 89.55 +/- 0.28  best 90.06 +/- 0.07  last50 89.64 +/- 0.04
+  fashion_fixprob                n=5  final 89.47 +/- 0.08  best 89.76 +/- 0.16  last50 89.36 +/- 0.08
+  fashion_fixprob_eps15          n=5  final 89.05 +/- 0.09  best 89.45 +/- 0.08  last50 89.02 +/- 0.09
+  fashion_prune_125k             n=5  final 90.14 +/- 0.16  best 90.65 +/- 0.11  last50 90.19 +/- 0.04
+  fashion_prune_91k              n=5  final 90.04 +/- 0.11  best 90.41 +/- 0.10  last50 89.99 +/- 0.09
+  fashion_prune_125k_perlayer    n=3  final 90.08 +/- 0.21  best 90.58 +/- 0.11  last50 90.15 +/- 0.06
+  fashion_prune_125k_random      n=5  final 88.98 +/- 0.33  best 89.32 +/- 0.17  last50 88.94 +/- 0.13
+
+paired differences (B - A), 90% CI, p, achieved bound
+  MNIST: fixed -> SET            final  n=3 +0.27 [-0.02, +0.57] p=0.1151 bound=0.57 per-seed +0.07..+0.38
+  MNIST: fixed -> SET            best   n=3 +0.31 [+0.25, +0.38] p=0.0048 bound=0.38 per-seed +0.27..+0.34
+  MNIST: fixed -> SET            last50 n=3 +0.32 [+0.23, +0.40] p=0.0083 bound=0.40 per-seed +0.26..+0.35
+  fixed eps20 -> SET             final  n=5 +0.09 [-0.15, +0.33] p=0.4829 bound=0.33 per-seed -0.12..+0.51
+  fixed eps20 -> SET             best   n=5 +0.30 [+0.20, +0.40] p=0.0030 bound=0.40 per-seed +0.14..+0.42
+  fixed eps20 -> SET             last50 n=5 +0.28 [+0.22, +0.34] p=0.0007 bound=0.34 per-seed +0.17..+0.34
+  fixed eps15 -> fixed eps20     final  n=5 +0.41 [+0.34, +0.48] p=0.0002 bound=0.48 per-seed +0.34..+0.50
+  fixed eps15 -> fixed eps20     best   n=5 +0.31 [+0.13, +0.49] p=0.0222 bound=0.49 per-seed +0.11..+0.56
+  fixed eps15 -> fixed eps20     last50 n=5 +0.33 [+0.22, +0.45] p=0.0036 bound=0.45 per-seed +0.17..+0.45
+  fixed eps15 -> SET             final  n=5 +0.50 [+0.28, +0.72] p=0.0083 bound=0.72 per-seed +0.22..+0.85
+  fixed eps15 -> SET             best   n=5 +0.61 [+0.47, +0.74] p=0.0006 bound=0.74 per-seed +0.44..+0.76
+  fixed eps15 -> SET             last50 n=5 +0.61 [+0.52, +0.70] p=0.0001 bound=0.70 per-seed +0.47..+0.72
+  SET -> prune 125k              final  n=5 +0.58 [+0.37, +0.80] p=0.0042 bound=0.80 per-seed +0.31..+0.80
+  SET -> prune 125k              best   n=5 +0.59 [+0.47, +0.72] p=0.0006 bound=0.72 per-seed +0.47..+0.80
+  SET -> prune 125k              last50 n=5 +0.55 [+0.52, +0.59] p=0.0000 bound=0.59 per-seed +0.52..+0.60
+  SET -> prune 91k               final  n=5 +0.49 [+0.13, +0.85] p=0.0454 bound=0.85 per-seed -0.09..+0.95
+  SET -> prune 91k               best   n=5 +0.35 [+0.26, +0.44] p=0.0013 bound=0.44 per-seed +0.26..+0.47
+  SET -> prune 91k               last50 n=5 +0.35 [+0.28, +0.43] p=0.0005 bound=0.43 per-seed +0.25..+0.42
+  SET -> prune 125k per-layer    final  n=3 +0.52 [+0.18, +0.85] p=0.0459 bound=0.85 per-seed +0.29..+0.66
+  SET -> prune 125k per-layer    best   n=3 +0.51 [+0.19, +0.82] p=0.0419 bound=0.82 per-seed +0.33..+0.70
+  SET -> prune 125k per-layer    last50 n=3 +0.48 [+0.39, +0.58] p=0.0046 bound=0.58 per-seed +0.44..+0.55
+  per-layer -> global 125k       final  n=3 +0.12 [+0.07, +0.17] p=0.0178 bound=0.17 per-seed +0.09..+0.14
+  per-layer -> global 125k       best   n=3 +0.02 [-0.32, +0.36] p=0.8780 bound=0.36 per-seed -0.21..+0.14
+  per-layer -> global 125k       last50 n=3 +0.06 [-0.09, +0.21] p=0.3689 bound=0.21 per-seed -0.03..+0.16
+  random mask -> magnitude       final  n=5 +1.16 [+0.71, +1.60] p=0.0051 bound=1.60 per-seed +0.68..+1.73
+  random mask -> magnitude       best   n=5 +1.34 [+1.26, +1.42] p=0.0000 bound=1.42 per-seed +1.24..+1.44
+  random mask -> magnitude       last50 n=5 +1.25 [+1.09, +1.41] p=0.0001 bound=1.41 per-seed +1.05..+1.42
+  random mask -> SET             final  n=5 +0.57 [+0.12, +1.03] p=0.0542 bound=1.03 per-seed -0.06..+1.15
+  random mask -> SET             best   n=5 +0.74 [+0.55, +0.94] p=0.0012 bound=0.94 per-seed +0.44..+0.97
+  random mask -> SET             last50 n=5 +0.70 [+0.53, +0.86] p=0.0008 bound=0.86 per-seed +0.51..+0.90
+  random mask -> fixed eps20     final  n=5 +0.49 [+0.14, +0.84] p=0.0415 bound=0.84 per-seed +0.06..+1.03
+  random mask -> fixed eps20     best   n=5 +0.44 [+0.18, +0.70] p=0.0229 bound=0.70 per-seed +0.11..+0.83
+  random mask -> fixed eps20     last50 n=5 +0.42 [+0.24, +0.60] p=0.0082 bound=0.60 per-seed +0.22..+0.65
+
+random mask vs fixed eps20 at 250 sparse epochs
+  best   fixed@250 89.29 diff +0.03 [-0.15, +0.21] p=0.734 bound=0.21
+  last50 fixed@250 88.88 diff +0.06 [-0.12, +0.23] p=0.529 bound=0.23

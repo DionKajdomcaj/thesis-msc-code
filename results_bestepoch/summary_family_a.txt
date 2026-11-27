@@ -1,0 +1,29 @@
+family A arm means (sd over seeds)
+  uniform eps1         n= 8  final test 85.92 +/- 0.23  best val 87.04 +/- 0.14  last50 val 86.68 +/- 0.14
+  uniform eps10        n= 3  final test 89.13 +/- 0.21  best val 90.27 +/- 0.04  last50 val 89.82 +/- 0.06
+  uniform eps20        n=14  final test 89.35 +/- 0.21  best val 90.49 +/- 0.19  last50 val 90.02 +/- 0.16
+  uniform eps50        n= 3  final test 89.52 +/- 0.11  best val 90.73 +/- 0.06  last50 val 90.17 +/- 0.08
+  preferential eps20   n= 3  final test 89.31 +/- 0.11  best val 90.22 +/- 0.04  last50 val 89.77 +/- 0.06
+  inverse eps20        n= 3  final test 89.43 +/- 0.28  best val 90.62 +/- 0.16  last50 val 90.11 +/- 0.14
+  preferential eps1    n= 8  final test 86.12 +/- 0.51  best val 87.43 +/- 0.27  last50 val 86.99 +/- 0.34
+  inverse eps1         n= 8  final test 85.11 +/- 0.19  best val 85.82 +/- 0.17  last50 val 85.45 +/- 0.16
+
+family A differences (B - A): paired when seed sets match, else Welch
+  eps1 -> eps10                    final test Welch  +3.22 [+2.91, +3.52] p=0.0000 pTOST=1.000 bound=3.52
+  eps1 -> eps10                    best val   Welch  +3.23 [+3.13, +3.33] p=0.0000 pTOST=1.000 bound=3.33
+  eps1 -> eps10                    last50 val Welch  +3.14 [+3.03, +3.26] p=0.0000 pTOST=1.000 bound=3.26
+  eps10 -> eps50                   final test paired +0.39 [+0.08, +0.69] p=0.0653 pTOST=0.195 bound=0.69
+  eps10 -> eps50                   best val   paired +0.46 [+0.32, +0.60] p=0.0104 pTOST=0.243 bound=0.60
+  eps10 -> eps50                   last50 val paired +0.35 [+0.12, +0.57] p=0.0461 pTOST=0.094 bound=0.57
+  eps20: uniform -> preferential   final test Welch  -0.04 [-0.20, +0.13] p=0.6667 pTOST=0.001 bound=0.20
+  eps20: uniform -> preferential   best val   Welch  -0.27 [-0.36, -0.18] p=0.0001 pTOST=0.000 bound=0.36
+  eps20: uniform -> preferential   last50 val Welch  -0.25 [-0.35, -0.15] p=0.0019 pTOST=0.001 bound=0.35
+  eps20: uniform -> inverse        final test Welch  +0.08 [-0.36, +0.52] p=0.6865 pTOST=0.055 bound=0.52
+  eps20: uniform -> inverse        best val   Welch  +0.14 [-0.10, +0.37] p=0.2712 pTOST=0.016 bound=0.37
+  eps20: uniform -> inverse        last50 val Welch  +0.09 [-0.12, +0.31] p=0.3899 pTOST=0.010 bound=0.31
+  eps1: uniform -> preferential    final test paired +0.21 [-0.15, +0.56] p=0.3095 pTOST=0.081 bound=0.56
+  eps1: uniform -> preferential    best val   paired +0.39 [+0.16, +0.62] p=0.0158 pTOST=0.201 bound=0.62
+  eps1: uniform -> preferential    last50 val paired +0.31 [+0.07, +0.56] p=0.0480 pTOST=0.099 bound=0.56
+  eps1: uniform -> inverse         final test paired -0.80 [-1.02, -0.58] p=0.0002 pTOST=0.983 bound=1.02
+  eps1: uniform -> inverse         best val   paired -1.22 [-1.34, -1.10] p=0.0000 pTOST=1.000 bound=1.34
+  eps1: uniform -> inverse         last50 val paired -1.22 [-1.32, -1.13] p=0.0000 pTOST=1.000 bound=1.32

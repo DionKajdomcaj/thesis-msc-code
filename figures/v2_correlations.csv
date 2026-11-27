@@ -1,0 +1,12 @@
+key,label,metric,scope,side,family,n,rho_pooled,p_pooled,rho_partial_edges,p_partial_edges,rho_within,q_pooled,q_partial_edges
+algebraic_connectivity|full,Algebraic connectivity [full],algebraic_connectivity,full,,confirmatory,4,-0.6000000000000001,0.4,,,-0.6000000000000001,0.825,
+alpha|layer0|cols,"Power-law α [layer0, cols]",alpha,layer0,cols,confirmatory,4,-0.39999999999999997,0.6,,,-0.3999999999999999,0.825,
+alpha|layer0|rows,"Power-law α [layer0, rows]",alpha,layer0,rows,confirmatory,4,0.0,1.0,,,0.0,1.0,
+alpha|layer1|cols,"Power-law α [layer1, cols]",alpha,layer1,cols,confirmatory,4,-0.39999999999999997,0.6,,,-0.3999999999999999,0.825,
+alpha|layer1|rows,"Power-law α [layer1, rows]",alpha,layer1,rows,confirmatory,4,-1.0,0.0,,,,0.0,
+alpha|layer2|cols,"Power-law α [layer2, cols]",alpha,layer2,cols,confirmatory,4,0.0,1.0,,,0.0,1.0,
+alpha|layer2|rows,"Power-law α [layer2, rows]",alpha,layer2,rows,confirmatory,4,0.39999999999999997,0.6,,,0.3999999999999999,0.825,
+assortativity|full,Assortativity r [full],assortativity,full,,confirmatory,4,0.0,1.0,,,0.0,1.0,
+clustering_bipartite|layer0,Bipartite clustering [layer0],clustering_bipartite,layer0,,confirmatory,4,-0.7999999999999999,0.2000000000000001,,,-0.7999999999999999,0.7333333333333337,
+clustering_bipartite|layer1,Bipartite clustering [layer1],clustering_bipartite,layer1,,confirmatory,4,1.0,0.0,,,,0.0,
+clustering_bipartite|layer2,Bipartite clustering [layer2],clustering_bipartite,layer2,,confirmatory,4,-0.6000000000000001,0.4,,,-0.6000000000000001,0.825,

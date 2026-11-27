@@ -1,0 +1,139 @@
+arm means (sd over seeds); family A arms are validation accuracy
+  mnist_set_n5                     n= 5 seeds 0-4  best 98.80 +/- 0.04  last50 98.61 +/- 0.02
+  mnist_fixprob_n5                 n= 5 seeds 0-4  best 98.48 +/- 0.04  last50 98.31 +/- 0.05
+  fashion_set_fresh                n= 5 seeds 0-4  best 90.06 +/- 0.07  last50 89.64 +/- 0.04
+  fashion_fixprob                  n= 5 seeds 0-4  best 89.76 +/- 0.16  last50 89.36 +/- 0.08
+  fashion_set_eps15                n= 5 seeds 0-4  best 90.06 +/- 0.09  last50 89.65 +/- 0.08
+  fashion_fixprob_eps15            n= 5 seeds 0-4  best 89.45 +/- 0.08  last50 89.02 +/- 0.09
+  fashion_setmask_fixed            n= 5 seeds 0-4  best 90.03 +/- 0.11  last50 89.53 +/- 0.09
+  fashion_setmask_curveball        n= 5 seeds 0-4  best 89.90 +/- 0.04  last50 89.44 +/- 0.05
+  fashion_prune_125k               n= 5 seeds 0-4  best 90.65 +/- 0.11  last50 90.19 +/- 0.04
+  fashion_prune_91k                n= 5 seeds 0-4  best 90.41 +/- 0.10  last50 89.99 +/- 0.09
+  fashion_prune_125k_perlayer_n5   n= 5 seeds 0-4  best 90.58 +/- 0.08  last50 90.16 +/- 0.06
+  fashion_prune_125k_random        n= 5 seeds 0-4  best 89.32 +/- 0.17  last50 88.94 +/- 0.13
+  fashion_prune_125k_gradual       n= 5 seeds 0-4  best 90.86 +/- 0.13  last50 90.40 +/- 0.09
+  fashion_fixprob@250              n= 5 seeds 0-4  best 89.29 +/- 0.09  last50 88.88 +/- 0.09
+  fashion_dense_500                n= 5 seeds 0-4  best 90.81 +/- 0.13  last50 90.26 +/- 0.04
+  A uniform eps1                   n= 8 seeds 0-7  best 87.04 +/- 0.14  last50 86.68 +/- 0.14
+  A uniform eps10                  n= 5 seeds 0-4  best 90.25 +/- 0.07  last50 89.80 +/- 0.09
+  A uniform eps20                  n=14 seeds 0-13  best 90.49 +/- 0.19  last50 90.02 +/- 0.16
+  A uniform eps50                  n= 5 seeds 0-4  best 90.70 +/- 0.11  last50 90.17 +/- 0.07
+  A preferential eps20             n= 8 seeds 0-7  best 90.30 +/- 0.09  last50 89.80 +/- 0.07
+  A inverse eps20                  n= 8 seeds 0-7  best 90.62 +/- 0.11  last50 90.14 +/- 0.10
+  A preferential eps1              n= 8 seeds 0-7  best 87.43 +/- 0.27  last50 86.99 +/- 0.34
+  A inverse eps1                   n= 8 seeds 0-7  best 85.82 +/- 0.17  last50 85.45 +/- 0.16
+
+paired contrasts, 90% CI, achieved bound; verdict at Delta = 0.25 uses the Holm p within the group
+
+=== best (primary measure)
+
+  Ch.4 reproduction (B)  (Holm over 3 tests)
+    MNIST: SET - fixed                           n=5 +0.33 [+0.27, +0.39] bound 0.39  p 0.0003 Holm 0.0006  DIFFERENT              (Delta 0.5: EQ)  per seed [0.33 0.34 0.27 0.42 0.27]
+    Fashion: SET - fixed eps20                   n=5 +0.30 [+0.20, +0.40] bound 0.40  p 0.0030 Holm 0.0030  DIFFERENT              (Delta 0.5: EQ)  per seed [0.35 0.27 0.14 0.42 0.33]
+    Fashion: SET - dense                         n=5 -0.75 [-0.83, -0.68] bound 0.83  p 0.0000 Holm 0.0001  DIFFERENT              (Delta 0.5: --)  per seed [-0.65 -0.72 -0.78 -0.86 -0.75]
+
+  Ch.7 rewiring and capacity (B)  (Holm over 10 tests)
+    SET - fixed eps20                            n=5 +0.30 [+0.20, +0.40] bound 0.40  p 0.0030 Holm 0.0242  DIFFERENT              (Delta 0.5: EQ)  per seed [0.35 0.27 0.14 0.42 0.33]
+    P1 SET - SET mask trained fixed              n=5 +0.03 [-0.07, +0.13] bound 0.13  p 0.5065 Holm 1.0000  EQUIVALENT             (Delta 0.5: EQ)  per seed [ 0.16  0.02  0.12 -0.05 -0.08]
+    P1 SET mask - its Curveball shuffle          n=5 +0.12 [+0.03, +0.22] bound 0.22  p 0.0505 Holm 0.2019  EQUIVALENT             (Delta 0.5: EQ)  per seed [0.   0.14 0.08 0.27 0.12]
+    P1 Curveball shuffle - fixed eps20           n=5 +0.15 [+0.02, +0.27] bound 0.27  p 0.0682 Holm 0.2046  inconclusive           (Delta 0.5: EQ)  per seed [ 0.19  0.11 -0.06  0.2   0.29]
+    P1 SET mask trained fixed - fixed eps20      n=5 +0.27 [+0.10, +0.44] bound 0.44  p 0.0289 Holm 0.1444  inconclusive           (Delta 0.5: EQ)  per seed [0.19 0.25 0.02 0.47 0.41]
+    fixed eps20 - fixed eps15                    n=5 +0.31 [+0.13, +0.49] bound 0.49  p 0.0222 Holm 0.1330  inconclusive           (Delta 0.5: EQ)  per seed [0.13 0.39 0.56 0.34 0.11]
+    P2 SET eps20 - SET eps15                     n=5 -0.00 [-0.12, +0.12] bound 0.12  p 1.0000 Holm 1.0000  EQUIVALENT             (Delta 0.5: EQ)  per seed [-0.02 -0.12  0.14  0.11 -0.11]
+    P2 SET eps15 - fixed eps15                   n=5 +0.61 [+0.50, +0.71] bound 0.71  p 0.0002 Holm 0.0025  DIFFERENT              (Delta 0.5: --)  per seed [0.5  0.78 0.56 0.65 0.55]
+    P2 SET eps20 - fixed eps15                   n=5 +0.61 [+0.47, +0.74] bound 0.74  p 0.0006 Holm 0.0057  DIFFERENT              (Delta 0.5: --)  per seed [0.48 0.66 0.7  0.76 0.44]
+    P2 interaction: rewiring gain eps15 - eps20  n=5 +0.31 [+0.16, +0.45] bound 0.45  p 0.0108 Holm 0.0753  inconclusive           (Delta 0.5: EQ)  per seed [0.15 0.51 0.42 0.23 0.22]
+
+  Ch.7 density and growth (A, validation)  (Holm over 6 tests)
+    eps10 - eps1                                 n=5 +3.22 [+3.06, +3.38] bound 3.38  p 0.0000 Holm 0.0000  DIFFERENT              (Delta 0.5: --)  per seed [3.16 3.14 3.38 3.01 3.41]
+    eps50 - eps10                                n=5 +0.45 [+0.38, +0.52] bound 0.52  p 0.0002 Holm 0.0006  DIFFERENT              (Delta 0.5: --)  per seed [0.39 0.44 0.55 0.38 0.5 ]
+    eps20: preferential - uniform                n=8 -0.18 [-0.30, -0.06] bound 0.30  p 0.0270 Holm 0.0541  inconclusive           (Delta 0.5: EQ)  per seed [-0.17  0.13 -0.35 -0.44  0.01 -0.18 -0.18 -0.27]
+    eps20: inverse - uniform                     n=8 +0.13 [-0.02, +0.28] bound 0.28  p 0.1418 Holm 0.1418  inconclusive           (Delta 0.5: EQ)  per seed [ 0.44  0.51 -0.12 -0.05  0.11  0.08 -0.01  0.1 ]
+    eps1: preferential - uniform                 n=8 +0.39 [+0.16, +0.62] bound 0.62  p 0.0158 Holm 0.0474  DIFFERENT              (Delta 0.5: --)  per seed [-0.11 -0.07  0.89  0.43  0.51  0.5   0.27  0.7 ]
+    eps1: inverse - uniform                      n=8 -1.22 [-1.34, -1.10] bound 1.34  p 0.0000 Holm 0.0000  DIFFERENT              (Delta 0.5: --)  per seed [-1.36 -1.29 -0.98 -1.27 -1.41 -1.38 -0.98 -1.08]
+
+  Ch.8 pruning (B)  (Holm over 13 tests)
+    magnitude 125k - SET                         n=5 +0.59 [+0.47, +0.72] bound 0.72  p 0.0006 Holm 0.0055  DIFFERENT              (Delta 0.5: --)  per seed [0.49 0.62 0.47 0.58 0.8 ]
+    magnitude 91k - SET                          n=5 +0.35 [+0.26, +0.44] bound 0.44  p 0.0013 Holm 0.0108  DIFFERENT              (Delta 0.5: EQ)  per seed [0.27 0.44 0.31 0.26 0.47]
+    per-layer 125k - SET                         n=5 +0.52 [+0.37, +0.66] bound 0.66  p 0.0016 Holm 0.0110  DIFFERENT              (Delta 0.5: --)  per seed [0.7  0.49 0.33 0.43 0.64]
+    global - per-layer 125k                      n=5 +0.07 [-0.08, +0.23] bound 0.23  p 0.3572 Holm 1.0000  EQUIVALENT             (Delta 0.5: EQ)  per seed [-0.21  0.13  0.14  0.15  0.16]
+    magnitude 125k - random mask                 n=5 +1.34 [+1.26, +1.42] bound 1.42  p 0.0000 Holm 0.0000  DIFFERENT              (Delta 0.5: --)  per seed [1.36 1.38 1.44 1.26 1.24]
+    per-layer 125k - random mask                 n=5 +1.26 [+1.08, +1.45] bound 1.45  p 0.0001 Holm 0.0016  DIFFERENT              (Delta 0.5: --)  per seed [1.57 1.25 1.3  1.11 1.08]
+    SET - random mask                            n=5 +0.74 [+0.55, +0.94] bound 0.94  p 0.0012 Holm 0.0107  DIFFERENT              (Delta 0.5: --)  per seed [0.87 0.76 0.97 0.68 0.44]
+    fixed eps20 - random mask                    n=5 +0.44 [+0.18, +0.70] bound 0.70  p 0.0229 Holm 0.1371  inconclusive           (Delta 0.5: --)  per seed [0.52 0.49 0.83 0.26 0.11]
+    random mask - fixed eps20 at 250 epochs      n=5 +0.03 [-0.15, +0.21] bound 0.21  p 0.7337 Holm 1.0000  EQUIVALENT             (Delta 0.5: EQ)  per seed [-0.05 -0.09 -0.15  0.15  0.29]
+    P9 gradual - one-shot 125k                   n=5 +0.21 [+0.02, +0.40] bound 0.40  p 0.0808 Holm 0.3484  inconclusive           (Delta 0.5: EQ)  per seed [0.42 0.02 0.43 0.07 0.1 ]
+    P9 gradual 125k - SET                        n=5 +0.80 [+0.67, +0.93] bound 0.93  p 0.0002 Holm 0.0025  DIFFERENT              (Delta 0.5: --)  per seed [0.91 0.64 0.9  0.65 0.9 ]
+    magnitude 125k - dense                       n=5 -0.16 [-0.30, -0.02] bound 0.30  p 0.0697 Holm 0.3484  inconclusive           (Delta 0.5: EQ)  per seed [-0.16 -0.1  -0.31 -0.28  0.05]
+    P9 gradual 125k - dense                      n=5 +0.05 [-0.13, +0.23] bound 0.23  p 0.6012 Holm 1.0000  EQUIVALENT             (Delta 0.5: EQ)  per seed [ 0.26 -0.08  0.12 -0.21  0.15]
+
+=== last50 (robustness check)
+
+  Ch.4 reproduction (B)  (Holm over 3 tests)
+    MNIST: SET - fixed                           n=5 +0.30 [+0.26, +0.35] bound 0.35  p 0.0002 Holm 0.0003  DIFFERENT              (Delta 0.5: EQ)  per seed [0.34 0.35 0.26 0.32 0.24]
+    Fashion: SET - fixed eps20                   n=5 +0.28 [+0.22, +0.34] bound 0.34  p 0.0007 Holm 0.0007  DIFFERENT              (Delta 0.5: EQ)  per seed [0.34 0.3  0.17 0.29 0.3 ]
+    Fashion: SET - dense                         n=5 -0.62 [-0.65, -0.60] bound 0.65  p 0.0000 Holm 0.0000  DIFFERENT              (Delta 0.5: --)  per seed [-0.59 -0.65 -0.61 -0.64 -0.62]
+
+  Ch.7 rewiring and capacity (B)  (Holm over 10 tests)
+    SET - fixed eps20                            n=5 +0.28 [+0.22, +0.34] bound 0.34  p 0.0007 Holm 0.0063  DIFFERENT              (Delta 0.5: EQ)  per seed [0.34 0.3  0.17 0.29 0.3 ]
+    P1 SET - SET mask trained fixed              n=5 +0.10 [+0.02, +0.19] bound 0.19  p 0.0665 Holm 0.2660  EQUIVALENT             (Delta 0.5: EQ)  per seed [ 0.19  0.02  0.14 -0.01  0.17]
+    P1 SET mask - its Curveball shuffle          n=5 +0.10 [+0.00, +0.19] bound 0.19  p 0.0970 Holm 0.2910  EQUIVALENT             (Delta 0.5: EQ)  per seed [ 0.11  0.19  0.08  0.17 -0.07]
+    P1 Curveball shuffle - fixed eps20           n=5 +0.08 [-0.01, +0.17] bound 0.17  p 0.1445 Holm 0.2910  EQUIVALENT             (Delta 0.5: EQ)  per seed [ 0.03  0.08 -0.06  0.13  0.2 ]
+    P1 SET mask trained fixed - fixed eps20      n=5 +0.18 [+0.07, +0.28] bound 0.28  p 0.0235 Holm 0.1173  inconclusive           (Delta 0.5: EQ)  per seed [0.15 0.27 0.03 0.3  0.14]
+    fixed eps20 - fixed eps15                    n=5 +0.33 [+0.22, +0.45] bound 0.45  p 0.0036 Holm 0.0252  DIFFERENT              (Delta 0.5: EQ)  per seed [0.25 0.42 0.45 0.38 0.17]
+    P2 SET eps20 - SET eps15                     n=5 -0.01 [-0.11, +0.08] bound 0.11  p 0.7747 Holm 0.7747  EQUIVALENT             (Delta 0.5: EQ)  per seed [ 0.12 -0.11  0.06 -0.06 -0.07]
+    P2 SET eps15 - fixed eps15                   n=5 +0.63 [+0.48, +0.77] bound 0.77  p 0.0007 Holm 0.0063  DIFFERENT              (Delta 0.5: --)  per seed [0.47 0.83 0.55 0.73 0.54]
+    P2 SET eps20 - fixed eps15                   n=5 +0.61 [+0.52, +0.70] bound 0.70  p 0.0001 Holm 0.0013  DIFFERENT              (Delta 0.5: --)  per seed [0.59 0.72 0.62 0.67 0.47]
+    P2 interaction: rewiring gain eps15 - eps20  n=5 +0.35 [+0.19, +0.50] bound 0.50  p 0.0086 Holm 0.0519  inconclusive           (Delta 0.5: --)  per seed [0.13 0.54 0.39 0.44 0.24]
+
+  Ch.7 density and growth (A, validation)  (Holm over 6 tests)
+    eps10 - eps1                                 n=5 +3.13 [+2.94, +3.33] bound 3.33  p 0.0000 Holm 0.0000  DIFFERENT              (Delta 0.5: --)  per seed [3.19 3.04 3.22 2.83 3.39]
+    eps50 - eps10                                n=5 +0.37 [+0.27, +0.47] bound 0.47  p 0.0014 Holm 0.0058  DIFFERENT              (Delta 0.5: EQ)  per seed [0.19 0.41 0.44 0.46 0.36]
+    eps20: preferential - uniform                n=8 -0.23 [-0.36, -0.09] bound 0.36  p 0.0160 Holm 0.0481  DIFFERENT              (Delta 0.5: EQ)  per seed [-0.18  0.14 -0.4  -0.52 -0.06 -0.29 -0.21 -0.28]
+    eps20: inverse - uniform                     n=8 +0.12 [-0.04, +0.28] bound 0.28  p 0.2094 Holm 0.2094  inconclusive           (Delta 0.5: EQ)  per seed [ 0.38  0.45 -0.24 -0.13  0.13 -0.06  0.18  0.25]
+    eps1: preferential - uniform                 n=8 +0.31 [+0.07, +0.56] bound 0.56  p 0.0480 Holm 0.0960  inconclusive           (Delta 0.5: --)  per seed [-0.32 -0.11  0.78  0.38  0.46  0.4   0.26  0.67]
+    eps1: inverse - uniform                      n=8 -1.22 [-1.32, -1.13] bound 1.32  p 0.0000 Holm 0.0000  DIFFERENT              (Delta 0.5: --)  per seed [-1.29 -1.25 -1.06 -1.33 -1.38 -1.37 -1.02 -1.1 ]
+
+  Ch.8 pruning (B)  (Holm over 13 tests)
+    magnitude 125k - SET                         n=5 +0.55 [+0.52, +0.59] bound 0.59  p 0.0000 Holm 0.0001  DIFFERENT              (Delta 0.5: --)  per seed [0.52 0.52 0.6  0.54 0.58]
+    magnitude 91k - SET                          n=5 +0.35 [+0.28, +0.43] bound 0.43  p 0.0005 Holm 0.0038  DIFFERENT              (Delta 0.5: EQ)  per seed [0.25 0.42 0.42 0.3  0.38]
+    per-layer 125k - SET                         n=5 +0.52 [+0.45, +0.60] bound 0.60  p 0.0001 Holm 0.0012  DIFFERENT              (Delta 0.5: --)  per seed [0.55 0.46 0.44 0.52 0.65]
+    global - per-layer 125k                      n=5 +0.03 [-0.05, +0.11] bound 0.11  p 0.4964 Holm 0.9927  EQUIVALENT             (Delta 0.5: EQ)  per seed [-0.03  0.05  0.16  0.02 -0.06]
+    magnitude 125k - random mask                 n=5 +1.25 [+1.09, +1.41] bound 1.41  p 0.0001 Holm 0.0008  DIFFERENT              (Delta 0.5: --)  per seed [1.42 1.26 1.41 1.05 1.11]
+    per-layer 125k - random mask                 n=5 +1.22 [+1.08, +1.37] bound 1.37  p 0.0001 Holm 0.0006  DIFFERENT              (Delta 0.5: --)  per seed [1.45 1.21 1.26 1.03 1.18]
+    SET - random mask                            n=5 +0.70 [+0.53, +0.86] bound 0.86  p 0.0008 Holm 0.0057  DIFFERENT              (Delta 0.5: --)  per seed [0.9  0.74 0.81 0.51 0.53]
+    fixed eps20 - random mask                    n=5 +0.42 [+0.24, +0.60] bound 0.60  p 0.0082 Holm 0.0408  DIFFERENT              (Delta 0.5: --)  per seed [0.55 0.45 0.65 0.22 0.23]
+    random mask - fixed eps20 at 250 epochs      n=5 +0.06 [-0.12, +0.23] bound 0.23  p 0.5291 Holm 0.9927  EQUIVALENT             (Delta 0.5: EQ)  per seed [-0.06 -0.11 -0.06  0.3   0.21]
+    P9 gradual - one-shot 125k                   n=5 +0.21 [+0.14, +0.28] bound 0.28  p 0.0024 Holm 0.0147  DIFFERENT              (Delta 0.5: EQ)  per seed [0.25 0.09 0.24 0.22 0.26]
+    P9 gradual 125k - SET                        n=5 +0.76 [+0.67, +0.85] bound 0.85  p 0.0001 Holm 0.0006  DIFFERENT              (Delta 0.5: --)  per seed [0.77 0.61 0.83 0.76 0.84]
+    magnitude 125k - dense                       n=5 -0.07 [-0.12, -0.03] bound 0.12  p 0.0277 Holm 0.1109  EQUIVALENT             (Delta 0.5: EQ)  per seed [-0.07 -0.13 -0.02 -0.11 -0.04]
+    P9 gradual 125k - dense                      n=5 +0.14 [+0.03, +0.24] bound 0.24  p 0.0472 Holm 0.1415  EQUIVALENT             (Delta 0.5: EQ)  per seed [ 0.19 -0.04  0.22  0.11  0.22]
+
+=== primary family, best epoch (Holm over the family)
+
+  superiority: p (17 claims)
+    eps1: inverse - uniform                      -1.22 bound 1.34  p_diff 2.5e-07  Holm 4.3e-06  survives
+    magnitude 125k - random mask                 +1.34 bound 1.42  p_diff 3.8e-06  Holm 6e-05  survives
+    Fashion: SET - dense                         -0.75 bound 0.83  p_diff 2.6e-05  Holm 0.0004  survives
+    per-layer 125k - random mask                 +1.26 bound 1.45  p_diff 0.00013  Holm 0.0019  survives
+    eps50 - eps10                                +0.45 bound 0.52  p_diff 0.00015  Holm 0.002  survives
+    P9 gradual 125k - SET                        +0.80 bound 0.93  p_diff 0.00023  Holm 0.0027  survives
+    P2 SET eps15 - fixed eps15                   +0.61 bound 0.71  p_diff 0.00025  Holm 0.0027  survives
+    MNIST: SET - fixed                           +0.33 bound 0.39  p_diff 0.0003  Holm 0.003  survives
+    magnitude 125k - SET                         +0.59 bound 0.72  p_diff 0.00055  Holm 0.005  survives
+    magnitude 91k - SET                          +0.35 bound 0.44  p_diff 0.0013  Holm 0.011  survives
+    SET - fixed eps20                            +0.30 bound 0.40  p_diff 0.003  Holm 0.021  survives
+    P2 interaction: rewiring gain eps15 - eps20  +0.31 bound 0.45  p_diff 0.011  Holm 0.065  does NOT survive
+    eps1: preferential - uniform                 +0.39 bound 0.62  p_diff 0.016  Holm 0.079  does NOT survive
+    fixed eps20 - fixed eps15                    +0.31 bound 0.49  p_diff 0.022  Holm 0.089  does NOT survive
+    eps20: preferential - uniform                -0.18 bound 0.30  p_diff 0.027  Holm 0.089  does NOT survive
+    P1 SET mask trained fixed - fixed eps20      +0.27 bound 0.44  p_diff 0.029  Holm 0.089  does NOT survive
+    P9 gradual - one-shot 125k                   +0.21 bound 0.40  p_diff 0.081  Holm 0.089  does NOT survive
+
+  equivalence at Delta 0.25: TOST p (6 claims)
+    P1 SET - SET mask trained fixed              +0.03 bound 0.13  p_tost 0.0049  Holm 0.029  survives
+    P2 SET eps20 - SET eps15                     -0.00 bound 0.12  p_tost 0.0049  Holm 0.029  survives
+    random mask - fixed eps20 at 250 epochs      +0.03 bound 0.21  p_tost 0.028  Holm 0.11  does NOT survive
+    global - per-layer 125k                      +0.07 bound 0.23  p_tost 0.034  Holm 0.11  does NOT survive
+    P9 gradual 125k - dense                      +0.05 bound 0.23  p_tost 0.038  Holm 0.11  does NOT survive
+    eps20: inverse - uniform                     +0.13 bound 0.28  p_tost 0.093  Holm 0.11  does NOT survive

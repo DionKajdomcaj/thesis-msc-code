@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+env/
+.venv/
+.mplconfig/
+data/
+*.so
+results*/run*_epoch*/
+results*/**/_metrics.json
+results*/checkpoint_run*.pkl
+results*/checkpoint_run*.pkl.tmp

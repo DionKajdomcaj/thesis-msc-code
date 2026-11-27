@@ -1,0 +1,27 @@
+condition,family,layer,stat,value,null_mean,z
+random mask 125k,B,0,n_edges,32545.2,,
+random mask 125k,B,0,degree_cv_out,0.14922032952308656,,
+random mask 125k,B,0,degree_cv_in,0.17043545842170715,,
+random mask 125k,B,0,isolated_out,0.0,,
+random mask 125k,B,0,isolated_in,0.0,,
+random mask 125k,B,0,clustering,0.02731757193992927,0.02732843373577586,-0.6917192092225344
+random mask 125k,B,0,nodf,4.3272450043695345,4.327784854391344,-0.4865276985459147
+random mask 125k,B,0,spectral_ratio,0.3177679181098938,0.31683690041303636,0.4993071829079051
+random mask 125k,B,1,n_edges,41495.2,,
+random mask 125k,B,1,degree_cv_out,0.14953037202358246,,
+random mask 125k,B,1,degree_cv_in,0.14907502830028535,,
+random mask 125k,B,1,isolated_out,0.0,,
+random mask 125k,B,1,isolated_in,0.0,,
+random mask 125k,B,1,clustering,0.025745497396748297,0.02574356849415489,0.2082790668525814
+random mask 125k,B,1,nodf,4.307106989802302,4.307717475287787,-0.7229256874225432
+random mask 125k,B,1,spectral_ratio,0.2986095368862152,0.2982563254237175,0.32080871429192187
+random mask 125k,B,2,n_edges,41551.6,,
+random mask 125k,B,2,degree_cv_out,0.15270372927188874,,
+random mask 125k,B,2,degree_cv_in,0.15353768467903137,,
+random mask 125k,B,2,isolated_out,0.0,,
+random mask 125k,B,2,isolated_in,0.0,,
+random mask 125k,B,2,clustering,0.025772368959228752,0.02577610282646855,-0.2464541183783707
+random mask 125k,B,2,nodf,4.331186068881381,4.331212534800426,0.15182432216499625
+random mask 125k,B,2,spectral_ratio,0.29775444865226747,0.2982846546173096,-0.4821606118410811
+random mask 125k,B,hidden1,fanin_fanout_spearman,0.011311333890116548,,
+random mask 125k,B,hidden2,fanin_fanout_spearman,-0.0248569866213131,,
