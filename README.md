@@ -92,3 +92,8 @@ Mocanu, D. C., Mocanu, E., Stone, P., Nguyen, P. H., Gibescu, M., & Liotta, A.
 (2018). Scalable training of artificial neural networks with adaptive sparse
 connectivity inspired by network science. *Nature Communications*, 9, 2383.
 https://doi.org/10.1038/s41467-018-04316-3
+
+## License
+
+MIT, see `LICENSE`. This covers the thesis code; `SET-MLP-Sparse-Python-Data-Structures/`
+is the original work of Mocanu et al. and keeps its authors' terms.
