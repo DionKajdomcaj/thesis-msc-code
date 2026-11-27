@@ -1,0 +1,21 @@
+README.md
+  s_18456f81575c27::t_346b34695cca78 97
+dense/experiments.py
+  s_18456f81575c27::t_d2339507bb1e18 590
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "1866b16fa6146bf5755943f602b93801c47c364d",
+  "prompts": {},
+  "sessions": {
+    "s_18456f81575c27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "48adc8c6-4d75-4858-9a20-5996d4697bf1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "DionKajdomcaj <dion.kajdomcaj@outlook.com>"
+    }
+  }
+}
